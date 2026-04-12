@@ -3,7 +3,7 @@ A simple 2D arcade-style Timber game developed in C++ using SFML, including play
 
 🎮 Features Real-time player movement (left/right) Tree chopping mechanics Collision detection with branches Score tracking system Sound effects for better gameplay experience Smooth animations using SFML
 
-🛠️ Technologies Used C++ SFML (Simple and Fast Multimedia Library) Ubuntu (Linux environment) Terminal for compilation and execution
+🛠️ Technologies Used C++ SFML (Simple and Fast Multimedia Library) Ubuntu (Linux environment) Terminal for compilation and execution and done in SFML version (2.5.1). There will be some in the code according to the newer version of SFML.
 
 ⚙️ Installation & Setup
 
